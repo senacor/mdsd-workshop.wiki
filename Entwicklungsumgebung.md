@@ -7,4 +7,4 @@ Folgende Tools müssen auf dem Rechner installiert sein:
 * [xtext 2.3.1](http://www.eclipse.org/Xtext/index.html)
 * [xtend 2.3.1](http://www.eclipse.org/xtend/index.html)
 
-Hinweis: Es gibt bereits eine komplett [vorkonfigurierte Eclipseinstallation](http://www.eclipse.org/downloads/download.php?file=/modeling/tmf/xtext/downloads/distros/) auf eclipse.org zum Download. Damit entfällt der Zwang, xtext und xtend als einzelne Pakete nachzuinstallieren.
+Hinweis: Es steht bereits eine komplett [vorkonfigurierte Eclipseinstallation](http://www.eclipse.org/downloads/download.php?file=/modeling/tmf/xtext/downloads/distros/) auf eclipse.org zum Download bereit. Damit entfällt der Zwang, xtext und xtend als einzelne Pakete nachzuinstallieren.
