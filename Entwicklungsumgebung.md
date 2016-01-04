@@ -3,7 +3,7 @@ Zur Durchführung des Workshops wird keine bestimmte Hardware und ebenso kein be
 Folgende Tools müssen auf dem Rechner installiert sein:   
 * [Java SDK ab Version 6](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 * [Apache Maven 3.0.x](http://maven.apache.org/)
-* [Eclipse ab Version 4.3 (Kepler)](http://www.eclipse.org/downloads/)
+* [Eclipse ab Version 4.3 (Kepler/Mars)](http://www.eclipse.org/downloads/)
 * [xtext ab 2.5](http://www.eclipse.org/Xtext/)
 * [xtend ab 2.5](http://www.eclipse.org/xtend/index.html)
 
