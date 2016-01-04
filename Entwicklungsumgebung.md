@@ -8,3 +8,4 @@ Folgende Tools müssen auf dem Rechner installiert sein:
 * [xtend ab 2.5](http://www.eclipse.org/xtend/index.html)
 
 Hinweis: Es steht bereits eine komplett [vorkonfigurierte Eclipseinstallation](http://www.eclipse.org/Xtext/download.html) auf eclipse.org zum Download bereit. Damit entfällt der Zwang, xtext und xtend als einzelne Pakete nachzuinstallieren.
+Noch ein kleiner Hinweis: Es gibt inzwischen auf der Download-Seite auch eine vorkonfigurierte IntelliJ IDEA Version. Bitte trotzdem die Eclipse-Variante verwenden, da ich weder Funktionsumfang noch Benutzung der IDEA Version kenne.  
